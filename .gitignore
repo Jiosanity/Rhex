@@ -16,3 +16,5 @@ tsconfig.tsbuildinfo
 /addons/
 /uploads/
 /backups/
+/docs
+AGENTS.md
